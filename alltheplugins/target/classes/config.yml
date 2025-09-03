@@ -1,0 +1,3 @@
+#Max limit for homes
+#This limit can be bypassed with the 'alltheplugins.sethome.unlimited' permission.
+max-homes: 3

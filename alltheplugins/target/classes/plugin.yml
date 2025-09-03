@@ -1,0 +1,154 @@
+name: AllThePlugins
+version: 1.0
+main: com.mjwitz.alltheplugins.AllThePlugins
+api-version: 1.21
+authors: [Mjwitz]
+description: A powerful essentials-like plugin with many useful commands.
+commands:
+  home:
+    description: Teleports a player to their home.
+    usage: /home [name]
+    permission: alltheplugins.home
+  sethome:
+    description: Sets a player's home location.
+    usage: /sethome <name>
+    permission: alltheplugins.sethome
+  delhome:
+    description: Deletes a player's home location.
+    usage: /delhome <name>
+    permission: alltheplugins.delhome
+  spawn:
+    description: Teleports a player to the world spawn.
+    usage: /spawn
+    permission: alltheplugins.spawn
+  setspawn:
+    description: Sets the world spawn location.
+    usage: /setspawn
+    permission: alltheplugins.setspawn
+  tp:
+    description: Teleports a player to another player.
+    usage: /tp <player>
+    permission: alltheplugins.tp
+  tpa:
+    description: Sends a teleport request to another player.
+    usage: /tpa <player>
+    permission: alltheplugins.tpa
+  help:
+    description: Displays a list of available commands.
+    usage: /help
+    permission: alltheplugins.help
+  mute:
+    description: Mutes a player from chatting.
+    usage: /mute <player>
+    permission: alltheplugins.mute
+  unmute:
+    description: Unmutes a player.
+    usage: /unmute <player>
+    permission: alltheplugins.unmute
+  broadcast:
+    description: Broadcasts a message to the server.
+    usage: /broadcast <message>
+    permission: alltheplugins.broadcast
+  fly:
+    description: Toggles flight mode.
+    usage: /fly
+    permission: alltheplugins.fly
+  top:
+    description: Teleports a player to the highest block above them.
+    usage: /top
+    permission: alltheplugins.top
+  time:
+    description: Sets the world time.
+    usage: /time <day|night|dusk|dawn>
+    permission: alltheplugins.time
+  kick:
+    description: Kicks a player from the server.
+    usage: /kick <player> [reason]
+    permission: alltheplugins.kick
+  setwarp:
+    description: Sets a server-wide warp location.
+    usage: /setwarp <name>
+    permission: alltheplugins.setwarp
+  warp:
+    description: Teleports a player to a warp location.
+    usage: /warp [name]
+    permission: alltheplugins.warp
+  invsee:
+    description: Views a player's inventory.
+    usage: /invsee <player>
+    permission: alltheplugins.invsee
+  back:
+    description: Teleports a player to their previous location.
+    usage: /back
+    permission: alltheplugins.back
+  party:
+    description: Party commands.
+    usage: /party <create|invite|accept|kick|leave|tp>
+    permission: alltheplugins.party
+permissions:
+  alltheplugins.sethome.unlimited:
+    description: Allows a player to bypass the home limit.
+    default: op
+  alltheplugins.mute.exempt:
+    description: Prevents a player from being muted.
+    default: op
+  alltheplugins.home:
+    description: Allows a player to use the /home command.
+    default: true
+  alltheplugins.sethome:
+    description: Allows a player to use the /sethome command.
+    default: true
+  alltheplugins.delhome:
+    description: Allows a player to use the /delhome command.
+    default: true
+  alltheplugins.spawn:
+    description: Allows a player to use the /spawn command.
+    default: true
+  alltheplugins.setspawn:
+    description: Allows a player to use the /setspawn command.
+    default: op
+  alltheplugins.tp:
+    description: Allows a player to use the /tp command.
+    default: op
+  alltheplugins.tpa:
+    description: Allows a player to use the /tpa command.
+    default: true
+  alltheplugins.help:
+    description: Allows a player to use the /help command.
+    default: true
+  alltheplugins.mute:
+    description: Allows a player to use the /mute command.
+    default: op
+  alltheplugins.unmute:
+    description: Allows a player to use the /unmute command.
+    default: op
+  alltheplugins.broadcast:
+    description: Allows a player to use the /broadcast command.
+    default: op
+  alltheplugins.fly:
+    description: Allows a player to use the /fly command.
+    default: op
+  alltheplugins.top:
+    description: Allows a player to use the /top command.
+    default: op
+  alltheplugins.time:
+    description: Allows a player to use the /time command.
+    default: op
+  alltheplugins.kick:
+    description: Allows a player to use the /kick command.
+    default: op
+  alltheplugins.setwarp:
+    description: Allows a player to use the /setwarp command.
+    default: op
+  alltheplugins.warp:
+    description: Allows a player to use the /warp command.
+    default: true
+  alltheplugins.invsee:
+    description: Allows a player to use the /invsee command.
+    default: op
+    alltheplugins.back:
+    description: Allows a player to use the /back command.
+    default: true
+  alltheplugins.party:
+    description: Allows a player to use the /party command.
+    default: true
